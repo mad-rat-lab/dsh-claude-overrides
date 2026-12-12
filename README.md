@@ -12,7 +12,7 @@ turns fold, reasoning stays collapsed, and assistant answers stay visible.
 1. Install DSH Desktop and `dsh-claude-style` in the desktop profile (`%USERPROFILE%\.dsh\profiles\desktop`).
 2. Clone this repo (private; needs GitHub access):
    ```
-   git clone https://github.com/zackhng/dsh-claude-overrides
+   git clone https://github.com/mad-rat-lab/dsh-claude-overrides
    cd dsh-claude-overrides
    ```
 3. Run:
